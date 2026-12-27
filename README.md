@@ -1,4 +1,4 @@
-# **Shweta Mishra**  
+# **Shweta Puri**  
 
 ## **Overview**  
 I am a data analytics professional with over **9 years of experience** in **Advanced Data Analytics** and **Business Consulting** across diverse industries, including **Debt Collection**, **Healthcare**, and **FMCG**. I specialize in building analytical models that solve complex business challenges, using tools like **SAS**, **Teradata SQL**, and **Python**. My strength lies in translating complex data insights into actionable business solutions for non-technical stakeholders.
